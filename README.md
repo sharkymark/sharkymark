@@ -1,7 +1,7 @@
 ## Mark Milligan
 
 
-Currently working full-time building the marketing and revenue (go-to-market) functions as VP of Revenue at Series A infra software startup based in South Park, SF called [Nuon](https://nuon.co)
+Currently working full-time building the marketing and revenue (go-to-market) functions as VP of Revenue at [Nuon](https://nuon.co) (Series A infra software startup based in South Park, SF)
 
 - [X](https://x.com/sharkymark123)
 - [LinkedIn](https://linkedin.com/in/marktmilligan)
