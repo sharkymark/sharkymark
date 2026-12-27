@@ -13,11 +13,11 @@ Formerly
 **Contact Information:**
 
 - Email: `mtm20176 <at> gmail.com`
-- Discord: `[sharkymark](https://discord.com/users/766072335546974228)`
+- Discord: [sharkymark](https://discord.com/users/766072335546974228)
 
 - ⚡ Learn more about me at my personal web site https://markmilligan.io
 
-- 🌱 I’m currently learning Rex
+- 🌱 I’m currently tinkering with Rex
 
 - ✨ Agents I use: Grok Build (formerly Cursor), Claude Code, Codex
 
