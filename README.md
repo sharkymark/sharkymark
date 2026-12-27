@@ -6,7 +6,7 @@ Currently working full-time building the marketing and revenue (go-to-market) fu
 - [X](https://x.com/sharkymark123)
 - [LinkedIn](https://linkedin.com/in/marktmilligan)
 
-Formerly
+You may know me from
 - [Coder](https://coder.com) - VP of Sales (0 to multi-million ARR)
 - and several startups, IBM software sales, and Price Waterhouse Management Consulting Services
 
