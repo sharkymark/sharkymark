@@ -15,7 +15,7 @@ Formerly
 - Email: `mtm20176 <at> gmail.com`
 - Discord: [sharkymark](https://discord.com/users/766072335546974228)
 
-**More about me **
+**More about me**
 - ⚡ Learn more about me at my personal web site https://markmilligan.io
 
 - 🌱 I’m currently tinkering with Rex
