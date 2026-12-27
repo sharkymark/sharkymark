@@ -6,12 +6,6 @@ Currently working full-time building the marketing and revenue (go-to-market) fu
 - [X](https://x.com/sharkymark123)
 - [LinkedIn](https://linkedin.com/in/marktmilligan)
 
-You might know me from:
-
-- Contributing to Neovim
-- Original Creator of Telescope.nvim
-- Selling coffee from the terminal
-
 Formerly
 - [Coder](https://coder.com) - VP of Sales (0 to multi-million ARR)
 - and several startups, IBM software sales, and Price Waterhouse Management Consulting Services
