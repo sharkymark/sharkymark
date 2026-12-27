@@ -10,7 +10,7 @@ You may know me from
 - [Coder](https://coder.com) - VP of Sales (0 to multi-million ARR)
 - and several startups, IBM software sales, and Price Waterhouse Management Consulting Services
 
-**Contact Information:**
+**Contact Information**
 
 - Email: `mtm20176 <at> gmail.com`
 - Discord: [sharkymark](https://discord.com/users/766072335546974228)
