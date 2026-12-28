@@ -7,7 +7,7 @@ Currently working full-time building the marketing and revenue (go-to-market) fu
 - [LinkedIn](https://linkedin.com/in/marktmilligan)
 
 **You may know me from**
-- [Coder](https://coder.com) - VP of Sales (0 to multi-million ARR)
+- [Coder](https://coder.com) - VP of Revenue (0 to multi-million ARR)
 - and several startups, IBM software sales, and Price Waterhouse Management Consulting Services
 
 **Contact Information**
